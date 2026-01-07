@@ -1,13 +1,16 @@
 import React from 'react';
+import Image from 'next/image';
 
 const Hero: React.FC = () => {
   return (
     <div className="relative pt-32 pb-24 lg:pt-52 lg:pb-48 overflow-hidden bg-slate-950">
       <div className="absolute inset-0 z-0 opacity-10 overflow-hidden">
-        <img 
+        <Image 
           src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=1600" 
           alt="Global Network Abstract" 
-          className="w-full h-full object-cover"
+          fill
+          priority
+          className="object-cover"
         />
         <div className="absolute inset-0 bg-slate-950/90"></div>
       </div>
