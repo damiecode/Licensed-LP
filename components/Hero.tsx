@@ -1,16 +1,15 @@
+
 import React from 'react';
-import Image from 'next/image';
 
 const Hero: React.FC = () => {
   return (
     <div className="relative pt-32 pb-24 lg:pt-52 lg:pb-48 overflow-hidden bg-slate-950">
       <div className="absolute inset-0 z-0 opacity-10 overflow-hidden">
-        <Image 
+        <img 
           src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=1600" 
           alt="Global Network Abstract" 
-          fill
-          priority
-          className="object-cover"
+          className="w-full h-full object-cover"
+          loading="eager"
         />
         <div className="absolute inset-0 bg-slate-950/90"></div>
       </div>
@@ -21,7 +20,7 @@ const Hero: React.FC = () => {
             <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-blue-500/10 border border-blue-400/20 text-blue-300 text-xs font-bold uppercase tracking-widest mb-8">
               Institutional Digital Infrastructure
             </div>
-            <h1 className="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white leading-[1.1] mb-8">
+            <h1 className="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white font-display leading-[1.1] mb-8">
               Modern Licensing, Built for <span className="text-blue-400">Scale</span>
             </h1>
             <p className="text-lg sm:text-xl text-slate-300 mb-10 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-medium">

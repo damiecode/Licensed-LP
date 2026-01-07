@@ -1,5 +1,5 @@
+
 import React from 'react';
-import Image from 'next/image';
 
 const TargetAudience: React.FC = () => {
   const segments = [
@@ -24,7 +24,7 @@ const TargetAudience: React.FC = () => {
     <div id="for-who" className="py-32 bg-slate-50 border-t border-slate-100">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h2 className="text-blue-700 font-bold text-sm uppercase tracking-[0.25em] mb-4">Who It&apos;s For</h2>
-        <h3 className="text-4xl sm:text-5xl font-extrabold text-slate-900 mb-20 tracking-tight leading-tight max-w-2xl mx-auto">
+        <h3 className="text-4xl sm:text-5xl font-extrabold text-slate-900 mb-20 tracking-tight leading-tight max-w-2xl mx-auto font-display">
           Built for Global <br /> <span className="text-blue-600">Regulatory Success.</span>
         </h3>
         
@@ -32,11 +32,10 @@ const TargetAudience: React.FC = () => {
           {segments.map((seg, idx) => (
             <div key={idx} className="bg-white p-3 rounded-[2.5rem] shadow-sm border border-slate-200 hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 text-left group">
               <div className="aspect-[4/3] rounded-[2rem] overflow-hidden mb-8 relative">
-                <Image 
+                <img 
                   src={seg.img} 
                   alt={seg.name} 
-                  fill
-                  className="object-cover grayscale group-hover:grayscale-0 transition-all duration-700 opacity-90" 
+                  className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 opacity-90" 
                 />
                 <div className="absolute inset-0 bg-blue-900/10 group-hover:opacity-0 transition-opacity"></div>
               </div>
