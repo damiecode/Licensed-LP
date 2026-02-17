@@ -20,9 +20,14 @@ const CTA: React.FC = () => {
         </p>
         
         <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
-          <button className="w-full sm:w-auto px-12 py-5 bg-blue-600 text-white font-bold rounded-xl shadow-2xl hover:bg-blue-700 transition-all text-xl">
+          <a 
+            href="https://licensed-mvp.vercel.app/" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="w-full sm:w-auto px-12 py-5 bg-blue-600 text-white font-bold rounded-xl shadow-2xl hover:bg-blue-700 transition-all text-xl text-center"
+          >
             Get Started
-          </button>
+          </a>
           <button className="w-full sm:w-auto px-12 py-5 bg-slate-800 text-white border border-slate-700 font-bold rounded-xl hover:bg-slate-700 transition-all text-xl">
             Request a Demo
           </button>

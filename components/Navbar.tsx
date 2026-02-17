@@ -45,9 +45,14 @@ const Navbar: React.FC = () => {
                 {link.name}
               </a>
             ))}
-            <button className="bg-blue-600 hover:bg-blue-700 text-white px-7 py-3 rounded-xl text-sm font-bold transition-all shadow-[0_10px_20px_-5px_rgba(37,99,235,0.4)] hover:shadow-[0_15px_25px_-5px_rgba(37,99,235,0.5)] active:scale-95">
+            <a 
+              href="https://licensed-mvp.vercel.app/" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="bg-blue-600 hover:bg-blue-700 text-white px-7 py-3 rounded-xl text-sm font-bold transition-all shadow-[0_10px_20px_-5px_rgba(37,99,235,0.4)] hover:shadow-[0_15px_25px_-5px_rgba(37,99,235,0.5)] active:scale-95"
+            >
               Get Started
-            </button>
+            </a>
           </div>
 
           <div className="md:hidden">

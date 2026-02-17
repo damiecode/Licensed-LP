@@ -29,7 +29,7 @@ const Hero: React.FC = () => {
             </p>
             
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
-              <a href="#cta" className="w-full sm:w-auto px-10 py-4 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-xl shadow-xl transition-all text-lg text-center">
+              <a href="https://licensed-mvp.vercel.app/" target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto px-10 py-4 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-xl shadow-xl transition-all text-lg text-center">
                 Get Started
               </a>
               <a href="#cta" className="w-full sm:w-auto px-10 py-4 bg-white/5 border border-white/20 text-white font-bold rounded-xl hover:bg-white/10 transition-all text-lg backdrop-blur-sm text-center">
