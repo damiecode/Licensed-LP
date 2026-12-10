@@ -13,19 +13,19 @@ import Footer from './components/Footer';
 
 const App: React.FC = () => {
   return (
-    <div className="min-h-screen flex flex-col overflow-x-hidden">
+    <div className="min-h-screen flex flex-col overflow-x-hidden bg-bg text-fg">
       <Navbar />
       <main className="flex-grow">
         <section id="hero">
           <Hero />
         </section>
-        <section id="problem" className="bg-white">
+        <section id="problem">
           <Problem />
         </section>
         <section id="solution">
           <Solution />
         </section>
-        <section id="how-it-works" className="bg-white">
+        <section id="how-it-works">
           <HowItWorks />
         </section>
         <section id="scale">
@@ -34,7 +34,7 @@ const App: React.FC = () => {
         <section id="impact">
           <Impact />
         </section>
-        <section id="for-who" className="bg-white">
+        <section id="for-who">
           <TargetAudience />
         </section>
         <section id="cta">
