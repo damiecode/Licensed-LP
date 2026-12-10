@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { CheckCircle2, AlertCircle, Loader2, CalendarCheck, ShieldCheck, Clock } from 'lucide-react';
+import { CheckCircle2, AlertCircle, Loader2, CalendarCheck, ShieldCheck, Clock, ChevronDown } from 'lucide-react';
 import { linkClick } from '../lib/router';
 
 // Public values: the same project URL and anon key the Licensed app ships to every browser.
@@ -104,54 +104,76 @@ const DemoPage: React.FC = () => {
                 <a href="/" onClick={linkClick} className="btn-secondary">Back to home</a>
               </div>
             ) : (
-              <form onSubmit={submit} className="space-y-5">
+              <form onSubmit={submit} className="space-y-8">
+                <div>
+                  <h2 className="text-xl font-semibold tracking-tight text-fg">Book a walkthrough</h2>
+                  <p className="text-sm text-muted mt-1">It takes about a minute. Fields marked optional can be left blank.</p>
+                </div>
+
                 {status === 'error' && (
                   <div className="flex items-center gap-3 rounded-xl border border-danger/20 bg-danger/10 p-4 text-sm text-danger">
                     <AlertCircle className="w-5 h-5 shrink-0" /> {error}
                   </div>
                 )}
-                <div className="grid sm:grid-cols-2 gap-5">
-                  <div>
-                    <label htmlFor="full_name" className={labelCls}>Full name</label>
-                    <input id="full_name" required maxLength={120} value={form.full_name} onChange={set('full_name')} className={inputCls} />
+
+                <fieldset className="space-y-5" aria-labelledby="grp-you">
+                  <h3 id="grp-you" className="text-xs font-semibold uppercase tracking-wider text-muted">About you</h3>
+                  <div className="grid sm:grid-cols-2 gap-5">
+                    <div>
+                      <label htmlFor="full_name" className={labelCls}>Full name</label>
+                      <input id="full_name" required maxLength={120} autoComplete="name" value={form.full_name} onChange={set('full_name')} className={inputCls} placeholder="Jane Okafor" />
+                    </div>
+                    <div>
+                      <label htmlFor="email" className={labelCls}>Work email</label>
+                      <input id="email" type="email" required maxLength={200} autoComplete="email" value={form.email} onChange={set('email')} className={inputCls} placeholder="jane@caa.gov" />
+                    </div>
                   </div>
                   <div>
-                    <label htmlFor="email" className={labelCls}>Work email</label>
-                    <input id="email" type="email" required maxLength={200} value={form.email} onChange={set('email')} className={inputCls} />
+                    <label htmlFor="role" className={labelCls}>Job title <span className="text-muted font-normal">(optional)</span></label>
+                    <input id="role" maxLength={120} autoComplete="organization-title" value={form.role} onChange={set('role')} className={inputCls} placeholder="Head of Personnel Licensing" />
+                  </div>
+                </fieldset>
+
+                <fieldset className="space-y-5 pt-8 border-t border-border" aria-labelledby="grp-org">
+                  <h3 id="grp-org" className="text-xs font-semibold uppercase tracking-wider text-muted">Your organization</h3>
+                  <div className="grid sm:grid-cols-2 gap-5">
+                    <div>
+                      <label htmlFor="organization" className={labelCls}>Organization name</label>
+                      <input id="organization" required maxLength={160} autoComplete="organization" value={form.organization} onChange={set('organization')} className={inputCls} placeholder="Civil Aviation Authority" />
+                    </div>
+                    <div>
+                      <label htmlFor="segment" className={labelCls}>Type of organization</label>
+                      <div className="relative">
+                        <select id="segment" value={form.segment} onChange={set('segment')} className={`${inputCls} appearance-none pr-10 cursor-pointer`}>
+                          {SEGMENT_OPTIONS.map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}
+                        </select>
+                        <ChevronDown className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted" />
+                      </div>
+                    </div>
                   </div>
                   <div>
-                    <label htmlFor="organization" className={labelCls}>Organization</label>
-                    <input id="organization" required maxLength={160} value={form.organization} onChange={set('organization')} className={inputCls} />
+                    <label htmlFor="message" className={labelCls}>What would you like to see? <span className="text-muted font-normal">(optional)</span></label>
+                    <textarea
+                      id="message"
+                      rows={4}
+                      maxLength={2000}
+                      value={form.message}
+                      onChange={set('message')}
+                      className="w-full min-h-[120px] rounded-xl border border-border bg-surface px-4 py-3 text-fg placeholder:text-muted focus:outline-none focus:ring-2 focus:ring-primary/40 resize-y"
+                      placeholder="e.g. the license types you issue and roughly how many renewals you handle each year"
+                    />
                   </div>
-                  <div>
-                    <label htmlFor="role" className={labelCls}>Your role <span className="text-muted font-normal">(optional)</span></label>
-                    <input id="role" maxLength={120} value={form.role} onChange={set('role')} className={inputCls} />
-                  </div>
-                </div>
-                <div>
-                  <label htmlFor="segment" className={labelCls}>I'm with a…</label>
-                  <select id="segment" value={form.segment} onChange={set('segment')} className={inputCls}>
-                    {SEGMENT_OPTIONS.map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}
-                  </select>
-                </div>
-                <div>
-                  <label htmlFor="message" className={labelCls}>What would you like to see? <span className="text-muted font-normal">(optional)</span></label>
-                  <textarea
-                    id="message"
-                    rows={4}
-                    maxLength={2000}
-                    value={form.message}
-                    onChange={set('message')}
-                    className={`${inputCls} h-auto py-3 resize-y`}
-                    placeholder="e.g. the license types you issue, roughly how many renewals you handle each year"
-                  />
-                </div>
+                </fieldset>
+
                 {/* Honeypot, hidden from people */}
                 <input type="text" name="website" tabIndex={-1} autoComplete="off" value={form.website} onChange={set('website')} className="hidden" aria-hidden="true" />
-                <button type="submit" disabled={status === 'sending'} className="btn-primary w-full disabled:opacity-60">
-                  {status === 'sending' ? <><Loader2 className="w-4 h-4 animate-spin" /> Sending…</> : 'Request a demo'}
-                </button>
-                <p className="text-xs text-muted text-center">We'll only use your details to contact you about Licensed.</p>
+
+                <div className="space-y-3">
+                  <button type="submit" disabled={status === 'sending'} className="btn-primary w-full disabled:opacity-60">
+                    {status === 'sending' ? <><Loader2 className="w-4 h-4 animate-spin" /> Sending…</> : 'Request a demo'}
+                  </button>
+                  <p className="text-xs text-muted text-center">We'll only use your details to contact you about Licensed.</p>
+                </div>
               </form>
             )}
           </div>
