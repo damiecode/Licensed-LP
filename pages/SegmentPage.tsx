@@ -25,24 +25,21 @@ const SegmentPage: React.FC<{ segment: Segment }> = ({ segment }) => {
             <h1 className="text-4xl sm:text-5xl font-bold tracking-tight text-fg mb-6">{segment.headline}</h1>
             <p className="text-lg text-muted leading-relaxed mb-8">{segment.intro}</p>
             <div className="flex flex-col sm:flex-row gap-3">
-              {segment.id === 'government' ? (
-                <a href={`/demo?segment=${segment.id}`} onClick={linkClick} className="btn-primary">Request a Demo</a>
+              {segment.primaryCta === 'demo' ? (
+                <>
+                  <a href={`/demo?segment=${segment.id}`} onClick={linkClick} className="btn-primary">Request a Demo</a>
+                  <a href={SIGNUP} target="_blank" rel="noopener noreferrer" className="btn-secondary">Create an account</a>
+                </>
               ) : (
-                <a href={SIGNUP} target="_blank" rel="noopener noreferrer" className="btn-primary">Get Started</a>
+                <>
+                  <a href={SIGNUP} target="_blank" rel="noopener noreferrer" className="btn-primary">Get Started</a>
+                  <a href={`/demo?segment=${segment.id}`} onClick={linkClick} className="btn-secondary">Request a Demo</a>
+                </>
               )}
-              <a
-                href={segment.id === 'government' ? SIGNUP : `/demo?segment=${segment.id}`}
-                onClick={segment.id === 'government' ? undefined : linkClick}
-                target={segment.id === 'government' ? '_blank' : undefined}
-                rel="noopener noreferrer"
-                className="btn-secondary"
-              >
-                {segment.id === 'government' ? 'Create an account' : 'Request a Demo'}
-              </a>
             </div>
           </div>
           <div className="card overflow-hidden aspect-[4/3]">
-            <img src={segment.img} alt={segment.name} className="w-full h-full object-cover" />
+            <img src={segment.img} alt={segment.name} className="w-full h-full object-cover" style={{ objectPosition: segment.imgPosition }} />
           </div>
         </div>
       </section>

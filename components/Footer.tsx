@@ -11,7 +11,7 @@ const Footer: React.FC = () => {
           <div className="max-w-sm">
             <Logo className="mb-5" />
             <p className="text-muted leading-relaxed">
-              Powering the future of global digital licensing. Build trust and accelerate economic growth with institutional-grade technology that scales with your governance needs.
+              Digital personnel licensing for aviation authorities: issue, renew and verify licenses for pilots, air traffic controllers and engineers.
             </p>
           </div>
 
@@ -20,7 +20,7 @@ const Footer: React.FC = () => {
               <h4 className="text-fg font-semibold text-sm mb-4">Platform</h4>
               <ul className="space-y-3 text-sm">
                 <li><a href="/#solution" className={linkCls}>Solutions</a></li>
-                <li><a href="/#scale" className={linkCls}>Governance</a></li>
+                <li><a href="/#how-it-works" className={linkCls}>How it works</a></li>
                 <li><a href="/#impact" className={linkCls}>Impact</a></li>
               </ul>
             </div>

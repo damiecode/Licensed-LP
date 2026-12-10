@@ -13,14 +13,14 @@ const Hero: React.FC = () => {
         <div className="grid lg:grid-cols-12 items-center gap-14 lg:gap-16">
           <div className="lg:col-span-7 text-center lg:text-left">
             <span className="pill bg-primary/10 text-primary border border-primary/20 mb-6">
-              Institutional Digital Infrastructure
+              Aviation Personnel Licensing
             </span>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.1] text-fg mb-6">
-              Modern Licensing, Built for <span className="text-primary">Scale</span>
+              Aviation licensing, <span className="text-primary">without the paperwork.</span>
             </h1>
             <p className="text-lg text-muted leading-relaxed mb-10 max-w-2xl mx-auto lg:mx-0">
-              A secure digital platform for issuing, managing, and verifying licenses across industries and jurisdictions.
-              Modernize compliance with an evergreen infrastructure designed for trust.
+              Licensed helps civil aviation authorities issue, renew and verify licenses for pilots, air traffic
+              controllers and engineers online, so license holders stay current and inspectors can check a license in seconds.
             </p>
 
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-3">
@@ -34,13 +34,13 @@ const Hero: React.FC = () => {
 
             <div className="mt-12 pt-8 border-t border-border flex items-center justify-center lg:justify-start gap-10">
               <div className="flex flex-col">
-                <span className="text-fg font-semibold text-2xl tracking-tight">SECURE</span>
-                <span className="text-muted text-xs font-medium uppercase tracking-wider">GLOBAL STANDARDS</span>
+                <span className="text-fg font-semibold text-2xl tracking-tight">ONLINE</span>
+                <span className="text-muted text-xs font-medium uppercase tracking-wider">APPLY &amp; RENEW</span>
               </div>
               <div className="w-px h-10 bg-border" />
               <div className="flex flex-col">
-                <span className="text-fg font-semibold text-2xl tracking-tight">VERIFIED</span>
-                <span className="text-muted text-xs font-medium uppercase tracking-wider">INSTANT VALIDATION</span>
+                <span className="text-fg font-semibold text-2xl tracking-tight">VERIFIABLE</span>
+                <span className="text-muted text-xs font-medium uppercase tracking-wider">CHECK ANY LICENSE</span>
               </div>
             </div>
           </div>
@@ -55,13 +55,13 @@ const Hero: React.FC = () => {
                   <span className="pill bg-success/10 text-success">Status: Valid</span>
                 </div>
                 <div className="space-y-4">
-                  <p className="text-xs font-medium text-muted uppercase tracking-wider">Digital License Record</p>
+                  <p className="text-xs font-medium text-muted uppercase tracking-wider">Commercial Pilot License</p>
                   <div className="h-5 w-5/6 bg-surface-2 rounded-lg" />
                   <div className="h-4 w-2/3 bg-surface-2 rounded-lg" />
                   <div className="pt-6 border-t border-border flex justify-between items-center">
                     <div>
-                      <p className="text-xs uppercase text-muted font-medium tracking-wider mb-1">RECORD ID.</p>
-                      <p className="text-sm font-mono text-fg font-semibold">LCS-GLOBAL-VER-1</p>
+                      <p className="text-xs uppercase text-muted font-medium tracking-wider mb-1">LICENSE NO.</p>
+                      <p className="text-sm font-mono text-fg font-semibold">CPL-A-004821</p>
                     </div>
                     <div className="w-12 h-12 rounded-lg bg-surface-2 text-muted flex items-center justify-center">
                       <QrCode className="w-7 h-7" />
@@ -72,8 +72,8 @@ const Hero: React.FC = () => {
               <div className="card hidden sm:flex items-center gap-3 absolute -bottom-7 -left-6 px-5 py-4">
                 <ShieldCheck className="w-5 h-5 text-primary" />
                 <div>
-                  <p className="text-xs font-medium text-muted uppercase tracking-wider">Security Hash</p>
-                  <p className="text-sm font-medium text-fg">Verified by Distributed Node</p>
+                  <p className="text-xs font-medium text-muted uppercase tracking-wider">Renewal due</p>
+                  <p className="text-sm font-medium text-fg">Medical certificate · 42 days</p>
                 </div>
               </div>
             </div>

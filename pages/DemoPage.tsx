@@ -9,10 +9,10 @@ const SUPABASE_ANON_KEY =
   'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndsZXZrcXpzZGJqZWxyZnFxY2prIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzEzODMwNzQsImV4cCI6MjA4Njk1OTA3NH0.DByj6JDSr-rSQBw09iGLS11aO3CwA9Z_8MoNHKx8vkc';
 
 const SEGMENT_OPTIONS = [
-  { value: 'government', label: 'Government agency' },
-  { value: 'sme', label: 'Business (SME or corporate)' },
-  { value: 'professional', label: 'Licensed professional' },
-  { value: 'other', label: 'Other' },
+  { value: 'government', label: 'Civil aviation authority' },
+  { value: 'professional', label: 'Pilot, controller or engineer' },
+  { value: 'sme', label: 'Airline, operator or training organization' },
+  { value: 'other', label: 'Another regulator or organization' },
 ];
 
 const inputCls =
@@ -74,12 +74,12 @@ const DemoPage: React.FC = () => {
           <p className="eyebrow">Request a demo</p>
           <h1 className="text-4xl sm:text-5xl font-bold tracking-tight text-fg mb-6">See Licensed in action.</h1>
           <p className="text-lg text-muted leading-relaxed mb-10">
-            Tell us a little about your organization and the licenses you manage. We'll get in touch to arrange a
-            walkthrough tailored to how you work.
+            Tell us about your authority and the personnel licenses you manage. We'll get in touch to arrange a
+            walkthrough built around your license types.
           </p>
           <ul className="space-y-5">
             {[
-              { icon: CalendarCheck, title: 'A walkthrough for your use case', body: 'Applications, approvals, renewals and payments, shown with your license types in mind.' },
+              { icon: CalendarCheck, title: 'A walkthrough for your use case', body: 'Applications, approvals, renewals and payments for pilot, controller and engineer licenses.' },
               { icon: ShieldCheck, title: 'Security and verification', body: 'How certificates are issued, stored and verified.' },
               { icon: Clock, title: 'A plan to get started', body: 'What a first pilot could look like for your team.' },
             ].map(({ icon: Icon, title, body }) => (
@@ -143,7 +143,7 @@ const DemoPage: React.FC = () => {
                     value={form.message}
                     onChange={set('message')}
                     className={`${inputCls} h-auto py-3 resize-y`}
-                    placeholder="e.g. the license types you issue, how many applications you handle each year"
+                    placeholder="e.g. the license types you issue, roughly how many renewals you handle each year"
                   />
                 </div>
                 {/* Honeypot, hidden from people */}

@@ -3,24 +3,24 @@ import { Globe, Building2, ArrowUpDown, Code2 } from 'lucide-react';
 
 const Scale: React.FC = () => {
   const points = [
-    { title: 'Universal Interop', desc: 'Built on protocols that interface with global professional registries.', icon: Globe },
-    { title: 'Multi-Agency Hub', desc: 'Consolidated infrastructure for aviation, maritime, and healthcare.', icon: Building2 },
-    { title: 'Smart Logic', desc: 'Easily define validation rules for any industry-specific requirement.', icon: ArrowUpDown },
-    { title: 'API connectivity', desc: 'High-throughput endpoints for seamless government integrations.', icon: Code2 },
+    { title: 'Every license type', desc: 'Pilot, air traffic controller, engineer and cabin crew licenses, ratings and endorsements.', icon: Globe },
+    { title: 'Built for aviation, ready for more', desc: 'Start with aviation personnel; extend later to maritime or other regulated professions.', icon: Building2 },
+    { title: 'Your rules', desc: 'Set the documents, ratings and validity periods each license type requires.', icon: ArrowUpDown },
+    { title: 'Online payments', desc: 'Collect license and renewal fees online, each payment tied to its application.', icon: Code2 },
   ];
 
   return (
     <div className="section">
       <div className="container-x">
         <div className="max-w-3xl mb-14">
-          <p className="eyebrow">Global Scale</p>
+          <p className="eyebrow">Built for regulators</p>
           <h2 className="section-title mb-6">
-            Governance Infrastructure <br className="hidden sm:block" /> built for the{' '}
-            <span className="text-primary">future.</span>
+            Designed around how <br className="hidden sm:block" />
+            <span className="text-primary">aviation authorities work.</span>
           </h2>
           <p className="section-lead">
-            Designed for multi-agency interoperability, Licensed provides the foundation for digital transformation in
-            any sovereign jurisdiction.
+            Licensed follows the personnel licensing process authorities already run, from first issue through every
+            renewal, so your team keeps the final say on every approval.
           </p>
         </div>
 

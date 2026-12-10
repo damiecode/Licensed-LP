@@ -56,7 +56,7 @@ const App: React.FC = () => {
   useEffect(() => {
     const titles: Record<string, string> = { '/demo': 'Request a Demo | Licensed' };
     const seg = path.startsWith('/solutions/') ? segmentBySlug(path.slice(11)) : undefined;
-    document.title = seg ? `${seg.name} | Licensed` : titles[path] || 'Licensed | Global Digital Licensing Infrastructure';
+    document.title = seg ? `${seg.name} | Licensed` : titles[path] || 'Licensed | Digital Aviation Personnel Licensing';
   }, [path]);
 
   return (

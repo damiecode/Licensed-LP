@@ -4,21 +4,21 @@ import { Download, Lock, Clock } from 'lucide-react';
 const Problem: React.FC = () => {
   const painPoints = [
     {
-      title: 'Fragmented Regulation',
+      title: 'Paper-based renewals',
       description:
-        'Siloed data and disconnected systems lead to verification delays and a lack of global interoperability.',
+        'Pilots, controllers and engineers renew licenses, ratings and medicals on paper forms, often in person, again and again.',
       icon: Download,
     },
     {
-      title: 'Insecure Issuance',
+      title: 'Hard to verify, easy to forge',
       description:
-        'Paper credentials are prone to fraud. We replace legacy methods with high-integrity, cryptographically signed data.',
+        'Ramp inspectors and employers have no quick way to confirm a paper license is genuine and still valid.',
       icon: Lock,
     },
     {
-      title: 'Economic Bottlenecks',
+      title: 'Lapses and backlogs',
       description:
-        'Months-long queues stifle market entry. We accelerate licensing to match the speed of modern commerce.',
+        'Missed expiry dates ground qualified people, while authority staff work through manual queues.',
       icon: Clock,
     },
   ];
@@ -29,7 +29,7 @@ const Problem: React.FC = () => {
         <div className="max-w-3xl mb-14">
           <p className="eyebrow">The Challenge</p>
           <h2 className="section-title">
-            Antiquated systems are holding back <span className="text-muted">economic transformation.</span>
+            Aviation licensing still runs <span className="text-muted">on paper and queues.</span>
           </h2>
         </div>
 

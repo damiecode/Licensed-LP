@@ -7,11 +7,11 @@ const CTA: React.FC = () => {
       <div className="container-x">
         <div className="card px-6 py-14 sm:px-12 sm:py-20 text-center">
           <h2 className="section-title mb-6 max-w-3xl mx-auto">
-            Ready to Modernize Your <br className="hidden sm:block" /> Compliance Infrastructure?
+            Ready to take aviation <br className="hidden sm:block" /> licensing online?
           </h2>
           <p className="section-lead mb-10 max-w-2xl mx-auto">
-            Deploy a secure, scalable solution for your licensing and regulatory needs. Experience a platform built for
-            institutional-grade reliability.
+            See how Licensed can handle your personnel licensing, from first application to every renewal. Book a demo
+            with our team or create an account to explore.
           </p>
 
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3">
@@ -24,7 +24,7 @@ const CTA: React.FC = () => {
           </div>
 
           <p className="mt-10 text-muted text-xs font-medium tracking-[0.2em] uppercase">
-            SECURE • TRANSPARENT • SCALABLE
+            ISSUE • RENEW • VERIFY
           </p>
         </div>
       </div>

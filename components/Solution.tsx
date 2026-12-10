@@ -4,27 +4,27 @@ import { LayoutDashboard, QrCode, Workflow, ShieldCheck, Check } from 'lucide-re
 const Solution: React.FC = () => {
   const features = [
     {
-      title: 'Regulatory Dashboards',
+      title: 'Authority dashboard',
       description:
-        'Institutional-grade command centers for global agencies to monitor, audit, and manage high-volume licensing flows.',
+        'Review applications and renewals in one queue, see every license holder\'s status and keep an audit trail of decisions.',
       icon: LayoutDashboard,
     },
     {
-      title: 'Universal Verification',
+      title: 'Instant verification',
       description:
-        'Cross-border verification systems that allow instant, offline-capable credential checks via secure QR protocols.',
+        'Each license carries a QR code that inspectors, operators and employers can scan to confirm it is genuine and current.',
       icon: QrCode,
     },
     {
-      title: 'Policy-Driven Flows',
+      title: 'Renewal reminders',
       description:
-        'Automate complex approval hierarchies with customizable logic that eliminates manual error and administrative bias.',
+        'License holders are reminded before licenses, ratings or medical certificates expire, and can renew online.',
       icon: Workflow,
     },
     {
-      title: 'Cryptographic Seals',
+      title: 'Tamper-proof certificates',
       description:
-        'Ensure document integrity with enterprise-grade digital signatures that are verifiable anywhere in the world.',
+        'Digitally signed certificates replace paper, so a forged or altered license is easy to spot.',
       icon: ShieldCheck,
     },
   ];
@@ -36,7 +36,7 @@ const Solution: React.FC = () => {
           <div>
             <p className="eyebrow">The Solution</p>
             <h2 className="section-title mb-12 max-w-2xl">
-              A Unified Framework for <span className="text-primary">Institutional Excellence.</span>
+              One platform for the <span className="text-primary">whole license lifecycle.</span>
             </h2>
 
             <div className="grid sm:grid-cols-2 gap-x-10 gap-y-10">

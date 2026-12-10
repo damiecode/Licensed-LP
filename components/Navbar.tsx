@@ -18,9 +18,9 @@ const Navbar: React.FC = () => {
 
   const navLinks = [
     { name: 'Solutions', href: '/#solution' },
-    { name: 'Governance', href: '/#scale' },
+    { name: 'How it works', href: '/#how-it-works' },
     { name: 'Impact', href: '/#impact' },
-    { name: 'Partners', href: '/#for-who' },
+    { name: 'Who it\'s for', href: '/#for-who' },
   ];
 
   return (

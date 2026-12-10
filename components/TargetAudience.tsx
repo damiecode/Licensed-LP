@@ -9,23 +9,24 @@ const TargetAudience: React.FC = () => {
     <div className="section">
       <div className="container-x">
         <div className="text-center max-w-3xl mx-auto mb-14">
-          <p className="eyebrow">Ecosystem Partners</p>
+          <p className="eyebrow">Who it's for</p>
           <h2 className="section-title mb-6">
-            Built for Global <br className="hidden sm:block" />
-            <span className="text-primary">Regulatory Success.</span>
+            One record, <br className="hidden sm:block" />
+            <span className="text-primary">shared by everyone who needs it.</span>
           </h2>
           <p className="section-lead">
-            Our platform connects every stakeholder in the licensing lifecycle through a single, secure, and intuitive
-            digital interface.
+            Authorities issue and renew, license holders stay current, and operators and inspectors verify, all from the
+            same trusted record.
           </p>
         </div>
 
         <div className="grid md:grid-cols-3 gap-6">
-          {SEGMENTS.map(({ name, desc, img, icon: Icon, slug }) => (
+          {SEGMENTS.map(({ name, desc, img, imgPosition, icon: Icon, slug }) => (
             <div key={name} className="card overflow-hidden flex flex-col group">
               <div className="aspect-[16/10] overflow-hidden bg-surface-2">
                 <img
                   src={img.replace('w=1600', 'w=800')}
+                  style={{ objectPosition: imgPosition }}
                   alt={name}
                   loading="lazy"
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
