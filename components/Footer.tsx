@@ -19,9 +19,9 @@ const Footer: React.FC = () => {
             <div>
               <h4 className="text-fg font-semibold text-sm mb-4">Platform</h4>
               <ul className="space-y-3 text-sm">
-                <li><a href="#solution" className={linkCls}>Solutions</a></li>
-                <li><a href="#scale" className={linkCls}>Governance</a></li>
-                <li><a href="#impact" className={linkCls}>Impact</a></li>
+                <li><a href="/#solution" className={linkCls}>Solutions</a></li>
+                <li><a href="/#scale" className={linkCls}>Governance</a></li>
+                <li><a href="/#impact" className={linkCls}>Impact</a></li>
               </ul>
             </div>
             <div>

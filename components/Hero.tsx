@@ -1,3 +1,4 @@
+import { linkClick } from '../lib/router';
 import React from 'react';
 import { Check, ShieldCheck, QrCode } from 'lucide-react';
 
@@ -26,7 +27,7 @@ const Hero: React.FC = () => {
               <a href="https://licensed-app-woad.vercel.app/#/signup" target="_blank" rel="noopener noreferrer" className="btn-primary">
                 Get Started
               </a>
-              <a href="#cta" className="btn-secondary">
+              <a href="/demo" onClick={linkClick} className="btn-secondary">
                 Request a Demo
               </a>
             </div>

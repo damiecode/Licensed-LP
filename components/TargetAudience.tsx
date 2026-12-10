@@ -1,27 +1,9 @@
 import React from 'react';
-import { Building, Users, Shield, ArrowRight } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
+import { SEGMENTS } from '../lib/segments';
+import { linkClick } from '../lib/router';
 
 const TargetAudience: React.FC = () => {
-  const segments = [
-    {
-      name: 'SMEs & Corporate',
-      desc: 'Simplify industrial permits, trade licenses, and safety certifications. We remove the bureaucratic friction so you can focus on sustainable growth.',
-      img: 'https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&q=80&w=800',
-      icon: Building,
-    },
-    {
-      name: 'Licensed Professionals',
-      desc: 'Maintain your credentials with a single, portable digital identity. Verified instantly for high-stakes roles in aviation, healthcare, or law.',
-      img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=800',
-      icon: Users,
-    },
-    {
-      name: 'Government Agencies',
-      desc: 'Modernize your national registries with automated issuance and fraud prevention. Build an ecosystem of trust through secure infrastructure.',
-      img: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&q=80&w=800',
-      icon: Shield,
-    },
-  ];
 
   return (
     <div className="section">
@@ -39,11 +21,11 @@ const TargetAudience: React.FC = () => {
         </div>
 
         <div className="grid md:grid-cols-3 gap-6">
-          {segments.map(({ name, desc, img, icon: Icon }) => (
+          {SEGMENTS.map(({ name, desc, img, icon: Icon, slug }) => (
             <div key={name} className="card overflow-hidden flex flex-col group">
               <div className="aspect-[16/10] overflow-hidden bg-surface-2">
                 <img
-                  src={img}
+                  src={img.replace('w=1600', 'w=800')}
                   alt={name}
                   loading="lazy"
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
@@ -56,13 +38,14 @@ const TargetAudience: React.FC = () => {
                 <h3 className="text-xl font-semibold text-fg mb-2">{name}</h3>
                 <p className="text-muted leading-relaxed">{desc}</p>
                 <div className="mt-auto pt-6">
-                  <button
-                    type="button"
+                  <a
+                    href={`/solutions/${slug}`}
+                    onClick={linkClick}
                     className="inline-flex items-center gap-2 text-primary font-medium text-sm rounded-lg hover:opacity-80 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
                   >
                     Learn More
                     <ArrowRight className="w-4 h-4" />
-                  </button>
+                  </a>
                 </div>
               </div>
             </div>

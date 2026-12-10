@@ -17,10 +17,10 @@ const Navbar: React.FC = () => {
   }, []);
 
   const navLinks = [
-    { name: 'Solutions', href: '#solution' },
-    { name: 'Governance', href: '#scale' },
-    { name: 'Impact', href: '#impact' },
-    { name: 'Partners', href: '#for-who' },
+    { name: 'Solutions', href: '/#solution' },
+    { name: 'Governance', href: '/#scale' },
+    { name: 'Impact', href: '/#impact' },
+    { name: 'Partners', href: '/#for-who' },
   ];
 
   return (
@@ -31,7 +31,7 @@ const Navbar: React.FC = () => {
     >
       <div className="container-x">
         <div className="flex h-16 items-center justify-between gap-4 py-3">
-          <a href="#" className="rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-primary/40" aria-label="Licensed home">
+          <a href="/" className="rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-primary/40" aria-label="Licensed home">
             <Logo />
           </a>
 

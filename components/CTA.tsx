@@ -1,3 +1,4 @@
+import { linkClick } from '../lib/router';
 import React from 'react';
 
 const CTA: React.FC = () => {
@@ -17,9 +18,9 @@ const CTA: React.FC = () => {
             <a href="https://licensed-app-woad.vercel.app/#/signup" target="_blank" rel="noopener noreferrer" className="btn-primary">
               Get Started
             </a>
-            <button type="button" className="btn-secondary">
+            <a href="/demo" onClick={linkClick} className="btn-secondary">
               Request a Demo
-            </button>
+            </a>
           </div>
 
           <p className="mt-10 text-muted text-xs font-medium tracking-[0.2em] uppercase">
