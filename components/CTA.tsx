@@ -21,7 +21,7 @@ const CTA: React.FC = () => {
         
         <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
           <a 
-            href="https://licensed-mvp.vercel.app/" 
+            href="https://licensed-app-woad.vercel.app/#/signup" 
             target="_blank" 
             rel="noopener noreferrer"
             className="w-full sm:w-auto px-12 py-5 bg-blue-600 text-white font-bold rounded-xl shadow-2xl hover:bg-blue-700 transition-all text-xl text-center"

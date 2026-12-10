@@ -46,7 +46,7 @@ const Navbar: React.FC = () => {
               </a>
             ))}
             <a 
-              href="https://licensed-mvp.vercel.app/" 
+              href="https://licensed-app-woad.vercel.app/#/signup" 
               target="_blank" 
               rel="noopener noreferrer"
               className="bg-blue-600 hover:bg-blue-700 text-white px-7 py-3 rounded-xl text-sm font-bold transition-all shadow-[0_10px_20px_-5px_rgba(37,99,235,0.4)] hover:shadow-[0_15px_25px_-5px_rgba(37,99,235,0.5)] active:scale-95"
